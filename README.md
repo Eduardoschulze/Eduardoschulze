@@ -34,7 +34,7 @@ Sistema web de agendamento para uma barbearia de Fraiburgo, **publicado e em uso
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [urna-eletronica](https://github.com/Eduardoschulze/urna-eletronica) | Urna eletrônica para votação da turma | JavaScript, HTML, CSS |
-| [jogo-da-velha](https://github.com/Eduardoschulze/jogo-da-velha) | Jogo da velha para dois jogadores no navegador | HTML, CSS, JavaScript |
+| [jogo-da-velha](https://github.com/Eduardoschulze/jogo-da-velha) | Jogo da velha no navegador | HTML, CSS, JavaScript |
 | [tela-de-cadastro](https://github.com/Eduardoschulze/tela-de-cadastro) | Tela de cadastro com formulário | HTML, CSS |
 
 ## 📫 Contato
